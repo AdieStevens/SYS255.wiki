@@ -16,5 +16,8 @@
 * Make sure your cabling MAC address match your MAC addresses in your configuration 
 * Default gateway is the address in which your computer sends its packets to in order to reach devices outside your network 
 * Tracert command tracks where your packets are going and the route they took 
-* 
+* All together just configuring my own firewall to my own workstation as I didn't know how to before, and by doing this I was able to access internet 
 # Troubleshooting 
+* This lab was a pain to say the least 
+* First off I didn't check my cabling MAC address so I had to go back and configure that 
+* Once I was finished for some reason I couldn't access internet, however, I could still ping champlain.edu. So I tried a couple things, first I double checked all my information to see if it was correct, then once it was I tried again, and still didn't work. So finally I tried using a different computer in my lab and for some reason that seemed to fix it. 
