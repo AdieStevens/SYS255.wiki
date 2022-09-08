@@ -14,4 +14,7 @@
 * After this we had internet and were able to communicate with other devices 
 # Key Takeaways 
 * Make sure your cabling MAC address match your MAC addresses in your configuration 
+* Default gateway is the address in which your computer sends its packets to in order to reach devices outside your network 
+* Tracert command tracks where your packets are going and the route they took 
+* 
 # Troubleshooting 
