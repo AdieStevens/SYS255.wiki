@@ -1,5 +1,5 @@
 # Assignments/Quizzes 
 * [[ DNS ]] 
 # Labs 
-* [[ Lab 01 ]] 
-* [[ Lab 02 ]] 
+* [[ Lab 01 - Environment Setup  ]] 
+* [[ Lab 02 - DNS + ADDS Role ]] 
