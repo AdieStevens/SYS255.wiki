@@ -8,6 +8,9 @@
 * Then we had to add our first Role which was to make sure our "Active Directory Domain Service" box was checked 
 * Then we had to configure our server to be domain, I did this through server manager. 
 * Next after rebooting we could login thru our Doman administrator account 
-* 
+* Then we had to create a DNS record on our server so that anyone using ad01 as a DNS server can resolve the Doman name fw01 
+* Went into server manager to get to DNS manager in which we added an entry for fw01, in order to do this we had to make a new zone which was just our network we were working on in order to make an entry for our firewall 
+
+
 # Key Takeaways 
 # Troubleshooting 
