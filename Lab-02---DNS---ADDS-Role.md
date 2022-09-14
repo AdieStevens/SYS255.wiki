@@ -10,7 +10,11 @@
 * Next after rebooting we could login thru our Doman administrator account 
 * Then we had to create a DNS record on our server so that anyone using ad01 as a DNS server can resolve the Doman name fw01 
 * Went into server manager to get to DNS manager in which we added an entry for fw01, in order to do this we had to make a new zone which was just our network we were working on in order to make an entry for our firewall 
-
+* After making the new configurations our fw01 and ad01 server are both in our reverse lookup zone 
+* After this we had to create a named domain users on ad01, one had to be a admin and other regular user 
+* In order for our wks01 to join adie.local we had to change its DNS to my ad01's address 
+* Now we are able to do a couple commands such as ping addresses however can't ping our firewall host name because It is not a domain joined system yet 
+* 
 
 # Key Takeaways 
 # Troubleshooting 
