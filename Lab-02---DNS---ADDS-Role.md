@@ -20,7 +20,7 @@
 * Create a new zone when trying to make a new host because the device needs to know the network the new host is in 
 * Server manager desktop app is a good and easy way to manage and change network configurations 
 * Make sure to remember all different passwords in case of emergency and to recover any lost data 
-* AGAIN make sure cabling is current before anything 
+* AGAIN make sure cabling is current before touching anything else
 # Troubleshooting 
 * MAKE SURE FIREWALL IS POWERED ON 
 * Anytime a newly reconfigured some parts of my network and it didn't work I would restart my system then it would be good to go 
