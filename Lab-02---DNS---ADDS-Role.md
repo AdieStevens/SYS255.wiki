@@ -15,6 +15,13 @@
 * In order for our wks01 to join adie.local we had to change its DNS to my ad01's address 
 * Now we are able to do a couple commands such as ping addresses however can't ping our firewall host name because It is not a domain joined system yet 
 * Now we needed to join my wks01 to my new domain, to do this we had to configure under the "computer name" and change it to domain instead of workgroup. after clicking domain I simply put my domain which was just my name. 
-* Now my wks01 has been added to my domain, my two new users have been added and after that I used my regular domain user account to sign back into my wks01 in order to do nslookup commaonds. 
+* Now my wks01 has been added to my domain, my two new users have been added and after that I used my regular domain user account to sign back into my wks01 in order to do nslookup commands. 
 # Key Takeaways 
+* Create a new zone when trying to make a new host because the device needs to know the network the new host is in 
+* Server manager desktop app is a good and easy way to manage and change network configurations 
+* Make sure to remember all different passwords in case of emergency and to recover any lost data 
+* AGAIN make sure cabling is current before anything 
 # Troubleshooting 
+* MAKE SURE FIREWALL IS POWERED ON 
+* Anytime a newly reconfigured some parts of my network and it didn't work I would restart my system then it would be good to go 
+* I had to create a new domain user or else I would not be able to sign in as a regular domain user rather only a administrative user  
