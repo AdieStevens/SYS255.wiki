@@ -17,5 +17,7 @@
 
 # Key Concepts 
 * We can go into our ad01 and add more A and PTR records for different devices to be on our domain name server 
-* 
+* Remote connect with SSH command in powershell 
+* History is useful, however, it is also important to clear your history once you are finished using it so it doesn't haunt you later on 
 # Trouble Shooting 
+* As always cabling 
