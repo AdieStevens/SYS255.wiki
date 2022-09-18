@@ -10,6 +10,12 @@
 * Then we used the command "history | head -n 10" to view our first 10 commands record in my history file 
 * Then we learned the ".bash_history" command to view old commands we put in earlier 
 * It showed us some security implications, first it is good to have this because we can look at our history and see if any malicious activity was going on, however, it is also a little scary because if we did not clean up our history someone else could see everything we have done. 
- 
+* Finally here are three new and important linux commands I learned 
+* Find command: Looks for files in your home directory whether that is in home directory or subdirectories 
+* Df Command: With this command you get an instant report on how much disk spaces usage on your system 
+* Chown command: This command will let you change or give authority to a file to someone else or even yourself if you are on a different system. 
+
 # Key Concepts 
+* We can go into our ad01 and add more A and PTR records for different devices to be on our domain name server 
+* 
 # Trouble Shooting 
