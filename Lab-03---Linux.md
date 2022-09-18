@@ -17,7 +17,10 @@
 
 # Key Concepts 
 * We can go into our ad01 and add more A and PTR records for different devices to be on our domain name server 
-* Remote connect with SSH command in powershell 
+* Remote connect with SSH command in PowerShell 
 * History is useful, however, it is also important to clear your history once you are finished using it so it doesn't haunt you later on 
 # Trouble Shooting 
 * As always cabling 
+* If you want to use the SSH command in PowerShell, you cannot be using x86 or ISE 
+* Snapshots are very important so if you make a mistake you can always go back and start from scratch 
+* This one is a funny one, however, the "ls" command is not the number 1 it is the letter L 
