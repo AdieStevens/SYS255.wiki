@@ -8,7 +8,8 @@
 * Did this using the SSH command in PowerShell  
 * Learned a lot about sudo 
 * Then we used the command "history | head -n 10" to view our first 10 commands record in my history file 
-* 
+* Then we learned the ".bash_history" command to view old commands we put in earlier 
+* It showed us some security implications, first it is good to have this because we can look at our history and see if any malicious activity was going on, however, it is also a little scary because if we did not clean up our history someone else could see everything we have done. 
  
 # Key Concepts 
 # Trouble Shooting 
