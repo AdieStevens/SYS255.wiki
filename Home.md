@@ -2,6 +2,7 @@
 * [[ DNS ]] 
 * [[ Deeper Look Into DNS ]] 
 * [[ Linux ]] 
+* [[ Assessment #1 Plan ]] 
 
 # Labs 
 * [[ Lab 01 - Environment Setup  ]] 
