@@ -3,7 +3,7 @@
 * [[ Deeper Look Into DNS ]] 
 * [[ Linux ]] 
 * [[ Assessment #1 Plan ]] 
-
+* [[ Securing SSH ]] 
 # Labs 
 * [[ Lab 01 - Environment Setup  ]] 
 * [[ Lab 02 - DNS + ADDS Role ]] 
