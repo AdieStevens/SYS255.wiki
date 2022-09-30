@@ -1,9 +1,6 @@
 * # Plan for complete infrastructure wipe 
 * In these notes you will see my plan for my infrastructure wipe 
-* What I am going to do is go lab by lab and go over every step just to refresh my brain of how I go my infrastructure up in the first place
-* In these notes you will see my header of each lab and key notes that I want to remember before going into the assessment 
-* [https://vcenter02.cyber.local](https://vcenter01.cyber.local/)
-# LAB 01 - Environmental Setup 
-* WAN IP: IP assigned to each student: 10.0.117.107 
-* Configure Firewall 
-* * 
+* I will first go over my environment lab 01, step by step and look over the key aspects of that lab such as assigning my interfaces and assigning my interface onto my wks01 
+* Then I will go over my ADDS lab 02. Go over creating my domain name server and adding my wks01 to it, and creating my adm and regular user accounts  
+* Next to my Linux Lab 03. I will go over my Linux configuration steps in nmtui and how to get my internet going so I can ssh into my linux users 
+* Then I will go over to DHCP Lab 04. 
