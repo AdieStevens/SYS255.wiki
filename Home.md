@@ -4,6 +4,7 @@
 * [[ Linux ]] 
 * [[ Assessment #1 Plan ]] 
 * [[ Securing SSH ]] 
+* [[ AD DS and Group Policy ]]  
 # Labs 
 * [[ Lab 01 - Environment Setup  ]] 
 * [[ Lab 02 - DNS + ADDS Role ]] 
