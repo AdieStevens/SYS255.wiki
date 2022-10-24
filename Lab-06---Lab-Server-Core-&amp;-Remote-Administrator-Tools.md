@@ -18,7 +18,8 @@
 *Then configure settings 
 * Then in "Customized Permissions" we need to assign the "Sales-USers" group created with full control custom permissions to the share, then remove "Everyone access to the share" that way only Alice the person in our specified group can see what is going on in this group. 
 * Then we just had to test access for Bob and Alice, by going into our share file "sales" and having Alice created a little note for her to see or others in the group.
-* Then we signed in via Bobs account to see if we could see the message that alice sent which we could not, if you could that means that your "Sales" file is shared with everyone and not specified to a certain group 
+* Then we signed in via Bobs account to see if we could see the message that Alice sent which we could not, if you could that means that your "Sales" file is shared with everyone and not specified to a certain group 
+# Deliverable #5 
 # Trouble Shooting 
 * REMEMBER: The local path to the share file we created earlier because you will need to add it in your network file on ad02 or else you will not be able to find it. You have to do this on Alice AND Bobs account 
 * Take notes of passwords and logins for creating new users, having to go back into our AD and find those out is time consuming and a pain 
