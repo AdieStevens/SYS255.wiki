@@ -4,7 +4,8 @@
 * [[ Linux ]] 
 * [[ Assessment #1 Plan ]] 
 * [[ Securing SSH ]] 
-* [[ AD DS and Group Policy ]]  
+* [[ AD DS and Group Policy ]] 
+* [[ DHCP is Down ]]  
 # Labs 
 * [[ Lab 01 - Environment Setup  ]] 
 * [[ Lab 02 - DNS + ADDS Role ]] 
