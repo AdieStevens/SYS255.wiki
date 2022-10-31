@@ -13,3 +13,4 @@
 * [[ Lab 04 - DHCP ]] 
 * [[ Lab 05 - ADDS and Group Policy ]] 
 * [[ Lab 06 - Lab Server Core & Remote Administrator Tools ]] 
+* [[ Lab 07 - Apache Lab ]]
