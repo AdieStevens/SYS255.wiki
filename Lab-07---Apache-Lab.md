@@ -31,4 +31,5 @@
 * To prove this you can go into active directory users and computers and you will see your 'web01-yourname' in there with your other windows computers. 
 # Troubleshooting 
 * As always cabling, make sure it matches your firewall 
-* 
+* 'systemctl' command is a life savior if you are ever unsure of if your service not running use 'systemctl status (service of choice)' to see if it is even turned on 
+* Duckduckgo is your best friend and can help you with any commands you are unsure of in linux 
