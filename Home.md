@@ -6,6 +6,7 @@
 * [[ Securing SSH ]] 
 * [[ AD DS and Group Policy ]] 
 * [[ DHCP is Down ]]  
+* [[ Assessment #2 Rehearsal ]] 
 # Labs 
 * [[ Lab 01 - Environment Setup  ]] 
 * [[ Lab 02 - DNS + ADDS Role ]] 
